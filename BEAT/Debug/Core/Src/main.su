@@ -1,0 +1,14 @@
+../Core/Src/main.c:111:17:Metronome_GetCounterClockHz	40	static
+../Core/Src/main.c:131:16:Metronome_SetBPM	72	static
+../Core/Src/main.c:189:13:Metronome_Start	8	static
+../Core/Src/main.c:214:13:Metronome_Stop	24	static,ignoring_inline_asm
+../Core/Src/main.c:233:13:UART_SendString	16	static
+../Core/Src/main.c:241:13:UART_ProcessCommand	112	static
+../Core/Src/main.c:335:5:main	80	static,ignoring_inline_asm
+../Core/Src/main.c:429:6:SystemClock_Config	96	static
+../Core/Src/main.c:521:13:MX_TIM6_Init	24	static
+../Core/Src/main.c:581:13:MX_USART1_UART_Init	8	static
+../Core/Src/main.c:637:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:1039:6:HAL_UART_RxCpltCallback	24	static
+../Core/Src/main.c:1086:6:HAL_TIM_PeriodElapsedCallback	16	static
+../Core/Src/main.c:1110:6:Error_Handler	4	static,ignoring_inline_asm
